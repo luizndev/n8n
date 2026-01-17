@@ -1,0 +1,29 @@
+{
+  "name": "n8n-app",
+  "version": "1.0.0",
+  "description": "Aplicação completa n8n para automação de workflows",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start:tunnel": "node index.js --tunnel",
+    "start:direct": "npx n8n start",
+    "start:direct:tunnel": "npx n8n start --tunnel",
+    "dev": "npx n8n start",
+    "n8n": "npx n8n"
+  },
+  "keywords": [
+    "n8n",
+    "workflow",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "n8n": "^1.66.0"
+  },
+  "engines": {
+    "node": ">=18.10.0",
+    "npm": ">=9.0.0"
+  }
+}
+
